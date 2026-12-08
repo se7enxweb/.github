@@ -6,10 +6,11 @@
 
 ---
 
-### ⭐ Find anything: the Awesome Exponential list
+### ⭐ Find anything: two awesome lists
 
-> **[Awesome Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation)** sorts every repository by purpose, with a summary and the official status of each one.
-> Looking for one name among thousands? The **[whole list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation/blob/main/WHOLE_LIST.md)** shows all of them on one page, no paging.
+> 🧱 **[Awesome Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation)**: the kernel, its extensions, designs, site packages, tools and SDKs. Exponential only.
+> 🏗️ **[Awesome Exponential Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation)**: Platform distributions, the legacy bridge, Ibexa, eZ Platform and Netgen bundles.
+> Every entry has a summary and its official status. Looking for one name? Each list has a **whole list** on one page, no paging: [Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation/blob/main/WHOLE_LIST.md) · [Platform](https://github.com/se7enxweb/exponential-platform-awesome-documentation/blob/main/WHOLE_LIST.md).
 
 ---
 
@@ -39,19 +40,19 @@ Runs on PHP 8.0 to 8.5 and seven databases. Your content, templates and extensio
 
 ### 📈 How big it has grown
 
-**3,469 public repositories** across the 7x accounts, **1,095** of them here, all sorted in the [awesome list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation).
+**3,470 public repositories** across the 7x accounts: **2,531 Exponential**, **878 Platform**, 61 unrelated forks left out of both lists.
+This account alone: **1,096**, of them 645 Exponential and 411 Platform.
 
-| Area (this account) | Repositories |
-|---|---:|
-| 🧱 Kernel and distributions | 23 |
-| 🧩 Exponential Layouts | 18 |
-| 🏎️ Velocity and servers | 1 |
-| 🧰 SDKs and npm packages | 41 |
-| 🛠️ Installers and tooling | 31 |
-| 📖 Documentation and community | 14 |
-| 🔌 Extensions (content, admin, commerce, newsletter, security, search, AI, themes, site packages, developer) | 462 |
-| 🍴 Forks of Platform, Ibexa and Netgen bundles | 394 |
-| 📚 Forks of libraries and frameworks | 111 |
+| 🧱 Exponential (this account) | Repos | 🏗️ Platform (this account) | Repos |
+|---|---:|---|---:|
+| Kernel and distributions | 7 | Distributions and kernels | 30 |
+| Exponential Layouts | 18 | Legacy bridge | 9 |
+| Velocity | 1 | Layouts and content browser | 24 |
+| SDKs and npm packages | 41 | Bundles by line (Ibexa 5, 4, 3, eZ Platform 2, 1) | 114 |
+| Installers and tooling | 16 | Netgen, Ibexa and community bundles | 165 |
+| Documentation | 14 | Documentation and tooling | 39 |
+| Extensions (content, admin, commerce, newsletter, security, search, AI, themes, site packages, developer) | 492 | Symfony-side libraries | 30 |
+| Libraries | 56 | | |
 
 **Official status:** ✅ 79 Supported · ☑️ 191 Approved · 🤝 130 Community Project · ⛔ 36 Deprecated · 📦 94 installed by default.
 
