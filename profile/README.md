@@ -1,117 +1,75 @@
 # 7x · se7enxweb
 
-**We keep Exponential shipping: the open-source PHP CMS behind sites that have run for 25 years, on today's PHP.**
+**🚀 We keep Exponential shipping: the open-source PHP CMS behind sites that have run for 25 years, on today's PHP.**
 
-[se7enx.com](https://se7enx.com) · [exponential.earth](https://exponential.earth) · [Docs](https://doc.exponential.earth) · [API reference](https://api.exponential.earth) · [Share](https://share.exponential.earth) · [Sponsor 7x](https://github.com/sponsors/se7enxweb)
-
-Exponential is the free, GPL continuation of the eZ Publish line. 7x (formerly Brookins Consulting) has worked on it for
-24+ years and has led the open-source project since 2023. Your existing content, templates and extensions keep running
-on PHP 8.0 through 8.5.
-
-**Try it:** [live demo](https://exponential.earth/about/demo) · [latest release](https://github.com/se7enxweb/exponential/releases/latest) · [Packagist](https://packagist.org/packages/se7enxweb/exponential)
+[se7enx.com](https://se7enx.com) · [exponential.earth](https://exponential.earth) · [📖 Docs](https://doc.exponential.earth) · [📦 Share](https://share.exponential.earth) · [API reference](https://api.exponential.earth) · [💛 Sponsor 7x](https://github.com/sponsors/se7enxweb)
 
 ---
 
-## Why teams stay on Exponential
+### ⭐ Find anything: the Awesome Exponential list
 
-- **Content that lasts.** A typed content model, versions, translations and multi-site from one install. Sites
-  launched in the 2000s still publish every day.
-- **Upgrades without rewrites.** Templates, extensions and content carry across PHP and platform upgrades. We do the
-  compatibility work so you don't have to rebuild.
-- **Your choice of stack.** The classic kernel, the Symfony-based Platform, or both side by side. Apache, nginx,
-  FrankenPHP or our own Velocity server.
-- **Free for good.** GPL, no license fees, no vendor lock-in. Fork it whenever you want.
+> **[Awesome Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation)** sorts every repository by purpose, with a summary and the official status of each one.
+> Looking for one name among thousands? The **[whole list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation/blob/main/WHOLE_LIST.md)** shows all of them on one page, no paging.
 
 ---
 
-## Start here
+### 🧭 What Exponential is
 
-| You want to | Go to |
-|---|---|
-| Run the CMS | [**exponential**](https://github.com/se7enxweb/exponential): Exponential 6, PHP 8.0–8.5, monthly releases · `composer require se7enxweb/exponential` |
-| Run the modern stack and the legacy one together | [**exponential-platform-nexus**](https://github.com/se7enxweb/exponential-platform-nexus): Platform v2–v5 + Exponential 6 in one install |
-| Run the modern stack only | [**exponential-platform-dxp**](https://github.com/se7enxweb/exponential-platform-dxp) · [**exponential-platform-legacy**](https://github.com/se7enxweb/exponential-platform-legacy) |
-| Serve PHP faster, without Apache or FPM | [**exponential-velocity**](https://github.com/se7enxweb/exponential-velocity): a pure-PHP web server with persistent workers and static binaries |
-| Let AI assistants work on a site safely | [**tron**](https://github.com/se7enxweb/tron): the open MCP server layer of Exponential. Agents act as real users, with tokens, policies and an audit log · `composer require se7enxweb/tron` · [product page](https://se7enx.com/products/tron) |
-| Stop bots and scanners before PHP runs | [**exp_request_shield**](https://github.com/se7enxweb/exp_request_shield): a small web application firewall that decides every request |
-| Move an old eZ Publish site forward | [**LegacyBridge**](https://github.com/se7enxweb/LegacyBridge) · [hire us](https://se7enx.com) |
-| Learn the platform | [Docs](https://doc.exponential.earth) · [free training books](#free-training-books) |
+A free, GPL content management system and PHP application platform: typed content, versions, translations and multi-site from one install.
+Runs on PHP 8.0 to 8.5 and seven databases. Your content, templates and extensions carry across upgrades. (It began in 1999 as eZ Publish.)
 
 ---
 
-## What we maintain
+### 🏁 Start here
 
-**Core**
-- [exponential](https://github.com/se7enxweb/exponential): the CMS kernel, admin and installers. Monthly releases, each
-  tested on every supported PHP version.
-- [exponential-velocity](https://github.com/se7enxweb/exponential-velocity): the application server. Workers stay warm
-  between requests, it ships as a single static binary, and it runs Exponential without Apache or PHP-FPM. [Product page](https://se7enx.com/products/exponential-velocity).
-- [symfony](https://github.com/se7enxweb/symfony): our Symfony fork. The 3.x and 5.x branches are maintained here for
-  current PHP, after upstream moved on.
-- [LegacyBridge](https://github.com/se7enxweb/LegacyBridge): runs legacy extensions and templates next to the Symfony
-  kernel, so a mixed site keeps working.
-
-**Building sites**
-- [explayouts](https://github.com/se7enxweb/explayouts) (Exponential Layouts): layouts, zones, blocks and rules, edited
-  visually by editors instead of in templates. [Product page](https://se7enx.com/products/exponential-layouts).
-- [expai](https://github.com/se7enxweb/expai) (Exponential Intelligence): AI-assisted writing and content creation
-  inside the editor, with the provider you choose. [Product page](https://se7enx.com/products/exponential-intelligence).
-- [tron](https://github.com/se7enxweb/tron): the open MCP server layer of Exponential. An AI agent works in your
-  installation as one of its real users, under that user's roles and policies, with its own token, an audit log and an
-  activity journal. [Product page](https://se7enx.com/products/tron).
-- [media-site](https://github.com/se7enxweb/media-site) · [media-site-legacy](https://github.com/se7enxweb/media-site-legacy):
-  a complete reference site, with content model, theme and layouts, to start from.
-
-**Extensions**
-- [cjw_newsletter](https://github.com/se7enxweb/cjw_newsletter): newsletters with lists, subscriptions and bounce
-  handling, built into the admin.
-- [ezjscore](https://github.com/se7enxweb/ezjscore): packs and caches CSS and JavaScript, now on jQuery 4.
-- [ezoe](https://github.com/se7enxweb/ezoe): the online rich text editor.
-- [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle): forms, surveys
-  and collected data in the content model.
-
-**Operations**
-- [exp_request_shield](https://github.com/se7enxweb/exp_request_shield): rate limits, browser checks and scanner bans,
-  with a dashboard in the admin.
-- [ezmigrationbundle](https://github.com/se7enxweb/ezmigrationbundle): content and schema migrations as versioned
-  YAML, run on every deploy.
-- [metadata-bundle](https://github.com/se7enxweb/metadata-bundle): SEO titles, descriptions, Open Graph and Twitter
-  cards per content type.
-- [database translator](https://github.com/se7enxweb/sevenx_exponential_platform_v5_database_translator): rewrites
-  MySQL queries to PostgreSQL in flight, so a site can move databases without code changes.
-
-Everything else: [all repositories](https://github.com/se7enxweb?tab=repositories).
+| | Entry point | What it is |
+|---|---|---|
+| 🧱 | [**exponential**](https://github.com/se7enxweb/exponential) | The kernel: CMS, admin and setup. `composer require se7enxweb/exponential` |
+| ⚡ | [**exponential-installer**](https://github.com/se7enxweb/exponential-installer) | One command installs a running site. |
+| 🧩 | [**explayouts**](https://github.com/se7enxweb/explayouts) | Exponential Layouts: the visual page builder. Layouts, zones, blocks and rules. |
+| 🏎️ | [**exponential-velocity**](https://github.com/se7enxweb/exponential-velocity) | Velocity: the PHP application server. Warm workers, no Apache or FPM needed. |
+| ⚛️ | [**sevenx_themes_react**](https://github.com/se7enxweb/sevenx_themes_react) | The React theme: a modern front end for Exponential 6. |
+| 🧰 | [**exponentialcms-client**](https://github.com/se7enxweb/exponentialcms-client) · [**create-exponentialcms**](https://github.com/se7enxweb/create-exponentialcms) | TypeScript SDKs on npm: a typed client plus React, Vue, Next.js and 20+ more integrations. |
+| 🤖 | [**tron**](https://github.com/se7enxweb/tron) · [**expai**](https://github.com/se7enxweb/expai) | The open MCP server and AI content creation. |
+| 🛡️ | [**exp_request_shield**](https://github.com/se7enxweb/exp_request_shield) | A small firewall that stops bots and scanners before PHP runs. |
+| 🔄 | [**xne**](https://github.com/se7enxweb/xne) | Safe, verified upgrades for Exponential installs. |
+| 🏗️ | [**exponential-platform-nexus**](https://github.com/se7enxweb/exponential-platform-nexus) · [**exponential-platform-dxp**](https://github.com/se7enxweb/exponential-platform-dxp) | The Symfony-based Platform lines, side by side with Exponential 6. |
 
 ---
 
-## Work with us
+### 📈 How big it has grown
 
-| Need | |
-|---|---|
-| A new site on Exponential | [se7enx.com](https://se7enx.com) |
-| Migrate from eZ Publish or another CMS | [se7enx.com](https://se7enx.com) |
-| Upgrade PHP, the platform or bundles | [se7enx.com](https://se7enx.com) |
-| Support, maintenance, a redesign | [se7enx.com](https://se7enx.com) |
-| Become a partner | [exponential.earth](https://exponential.earth) |
+**3,469 public repositories** across the 7x accounts, **1,095** of them here, all sorted in the [awesome list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation).
 
-## Sponsor
+| Area (this account) | Repositories |
+|---|---:|
+| 🧱 Kernel and distributions | 23 |
+| 🧩 Exponential Layouts | 18 |
+| 🏎️ Velocity and servers | 1 |
+| 🧰 SDKs and npm packages | 41 |
+| 🛠️ Installers and tooling | 31 |
+| 📖 Documentation and community | 14 |
+| 🔌 Extensions (content, admin, commerce, newsletter, security, search, AI, themes, site packages, developer) | 462 |
+| 🍴 Forks of Platform, Ibexa and Netgen bundles | 394 |
+| 📚 Forks of libraries and frameworks | 111 |
 
-Every release, security fix and PHP update is paid for by sponsors and client work. If your business runs on this
-platform, sponsoring it is maintenance budget, not charity.
+**Official status:** ✅ 79 Supported · ☑️ 191 Approved · 🤝 130 Community Project · ⛔ 36 Deprecated · 📦 94 installed by default.
 
-- **[Sponsor 7x](https://github.com/sponsors/se7enxweb)**: pays for the releases, the PHP work and the support.
-- **[Sponsor the Exponential project](https://github.com/sponsors/exponentialcms)**: pays for the core libraries, the docs and community infrastructure.
+Archives kept alive: [ezpublishlegacyprojects](https://github.com/ezpublishlegacyprojects) (987) · [ezpublishlegacy](https://github.com/ezpublishlegacy) (799) · [brookinsconsulting](https://github.com/brookinsconsulting) (354) · [ezecosystem](https://github.com/ezecosystem) (234).
 
-## Free training books
+---
 
-700+ pages; everything in them still applies to Exponential today.
+### 🤝 Work with us
 
-- [Basics](https://github.com/se7enxweb/mirror.exponential.se7enx.com/blob/master/books/ez_publish_basics_english.pdf)
-- [Content management basics](https://github.com/se7enxweb/mirror.exponential.se7enx.com/blob/master/books/ez_publish_content_management_basics.pdf)
-- [Advanced content management](https://github.com/se7enxweb/mirror.exponential.se7enx.com/blob/master/books/ez_publish_advanced_content_management.pdf)
+New sites, migrations, PHP and platform upgrades, support: **[se7enx.com](https://se7enx.com)**. Partners: **[exponential.earth](https://exponential.earth)**.
 
-## Contact
+### 💛 Sponsor
 
-[se7enx.com](https://se7enx.com) · [Community Slack](https://ezcommunity.slack.com) · Security reports: security@se7enx.com
+Releases, security fixes and PHP updates are paid for by sponsors and client work.
+**[Sponsor 7x](https://github.com/sponsors/se7enxweb)** · **[Sponsor the Exponential project](https://github.com/sponsors/exponentialcms)**
+
+### 📬 Contact
+
+[se7enx.com](https://se7enx.com) · [Community Slack](https://ezcommunity.slack.com) · 🔒 Security reports: security@se7enx.com
 
 <sub>Exponential is not affiliated with eZ Systems or Ibexa. All software here is GPL-licensed and free.</sub>
