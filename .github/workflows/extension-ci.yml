@@ -15,7 +15,7 @@
 #       uses: se7enxweb/.github/.github/workflows/extension-ci.yml@main
 #
 # What it checks, in one job so a repository costs one runner:
-#   - php -l on every tracked PHP file, on each of PHP 7.4 and 8.0-8.5 that the
+#   - php -l on every tracked PHP file, on each of PHP 7.4 and 8.0-8.6 that the
 #     package's composer.json "require.php" admits (all of them when it states none)
 #   - optional tests on each of those versions: PHPUnit with the repository's own
 #     configuration (input phpunit: true) and a test command (input test-command)
@@ -75,7 +75,7 @@ jobs:
           require getenv('RUNNER_TEMP') . '/semver/vendor/autoload.php';
           $json = is_file('composer.json') ? json_decode(file_get_contents('composer.json'), true) : array();
           $constraint = isset($json['require']['php']) ? trim($json['require']['php']) : '';
-          $all = array('7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5');
+          $all = array('7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5', '8.6');
           $out = array();
           foreach ($all as $v) {
               if ($constraint === '') { $out[] = $v; continue; }
@@ -89,7 +89,7 @@ jobs:
             list=" $(php "$RUNNER_TEMP/versions.php") "
           fi
           echo "PHP versions:$list"
-          if [ "$list" = "  " ]; then echo "::error::composer.json require.php admits none of PHP 7.4, 8.0-8.5"; exit 1; fi
+          if [ "$list" = "  " ]; then echo "::error::composer.json require.php admits none of PHP 7.4, 8.0-8.6"; exit 1; fi
           echo "list=$list" >> "$GITHUB_OUTPUT"
 
       - name: Write the lint script
@@ -210,6 +210,17 @@ jobs:
           tools: ${{ inputs.phpunit && 'phpunit' || 'none' }}
       - name: PHP 8.5 syntax and tests
         if: always() && contains(steps.versions.outputs.list, ' 8.5 ')
+        env: { EXCLUDE: '${{ inputs.lint-exclude }}', EXCLUDE74: '${{ inputs.lint-exclude-php74 }}', TEST_COMMAND: '${{ inputs.test-command }}', PHPUNIT: '${{ inputs.phpunit }}' }
+        run: '"$RUNNER_TEMP/lint.sh" && "$RUNNER_TEMP/tests.sh"'
+
+      - if: always() && contains(steps.versions.outputs.list, ' 8.6 ')
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.6'
+          coverage: none
+          tools: ${{ inputs.phpunit && 'phpunit' || 'none' }}
+      - name: PHP 8.6 syntax and tests
+        if: always() && contains(steps.versions.outputs.list, ' 8.6 ')
         env: { EXCLUDE: '${{ inputs.lint-exclude }}', EXCLUDE74: '${{ inputs.lint-exclude-php74 }}', TEST_COMMAND: '${{ inputs.test-command }}', PHPUNIT: '${{ inputs.phpunit }}' }
         run: '"$RUNNER_TEMP/lint.sh" && "$RUNNER_TEMP/tests.sh"'
 
