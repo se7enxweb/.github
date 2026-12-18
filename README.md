@@ -34,7 +34,7 @@ jobs:
 ```
 
 In one job (one runner per repository) it runs `php -l` on every tracked PHP file on each of
-PHP 7.4 and 8.0-8.5 that `require.php` in the repository's `composer.json` admits (all of them
+PHP 7.4 and 8.0-8.6 that `require.php` in the repository's `composer.json` admits (all of them
 when it states none), `xmllint` on `extension.xml`, a parity check of the version in
 `ezinfo.php`, `extension.xml` and a `version` in `composer.json`, and PHPUnit when the
 repository has a PHPUnit configuration and `phpunit/phpunit` in `require-dev`. Inputs:
